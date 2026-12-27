@@ -31,5 +31,5 @@ npm run typecheck
 npm run build
 docker build -t next-example .
 docker run -d --name preview -p 127.0.0.1:3000:3000 next-example
-curl --retry 10 --retry-connrefused --fail --silent --output /dev/null http://127.0.0.1:3000/
+curl --retry 10 --retry-delay 2 --retry-all-errors --fail --silent --show-error --output /dev/null http://127.0.0.1:3000/
 ~~~
